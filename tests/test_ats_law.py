@@ -121,6 +121,18 @@ class AtsLawTest(unittest.TestCase):
                     "wheel_wear_unfixable", "trailer_wheel_wear", "trailer_wheel_wear_unfixable"):
             self.changed("no_damage", "def/damage_data.sii", key, 0)
 
+    def test_no_damage_zeroes_every_damage_and_wear_key(self):
+        """Игрок 02.11: «I'm still experiencing some damage». Закон: в damage_data.sii мода каждый ключ урона и износа
+        (*_coef, *_dmg, *_ratio, *_wear*), который в игре не 0, у нас 0 - и распределение по частям тоже, чтобы урон не
+        прошёл в обход общего коэффициента; новый ключ после обновления игры этот закон увидит сам."""
+        path = "def/damage_data.sii"
+        stock, built = self.stock(path), self.built("no_damage", path)
+        pat = r"^\s*(\w*(?:_coef|_dmg|_ratio|_wear\w*))\s*:\s*([^#\s]+)"
+        keys = {k for k, v in re.findall(pat, stock, re.M) if float(v) != 0}
+        self.assertGreaterEqual(len(keys), 20, sorted(keys))
+        for key in sorted(keys):
+            self.assertEqual(one(built, key), 0.0, key)
+
     # ---- No Rollover
     def test_no_rollover(self):
         self.changed("no_rollover", "def/vehicle/physics.sii", "sway_bar_stiffness_factor", 3.0)

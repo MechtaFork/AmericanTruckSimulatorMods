@@ -11,5 +11,15 @@
   "ru": [
     "- Грузовик и прицеп не получают урон, нет износа двигателя, коробки и колёс, груз не повреждается.",
     "Ограничения: повреждения, полученные до мода, остаются, пока их один раз не починить."
-  ]
+  ],
+  "changelog": {
+    "1.0.1": {
+      "en": [
+        "1.0.1: damage is now also switched off part by part (cab, chassis, engine, gearbox, wheels, trailer body, chassis and wheels, including the unrepairable share), so no damage gets through. Damage your truck took before the mod stays until the first repair."
+      ],
+      "ru": [
+        "1.0.1: урон теперь выключен и по частям (кабина, рама, двигатель, коробка, колёса, кузов, рама и колёса прицепа, в том числе неустранимая доля), чтобы урон не проходил в обход. Повреждения, полученные до мода, остаются до первого ремонта."
+      ]
+    }
+  }
 }
