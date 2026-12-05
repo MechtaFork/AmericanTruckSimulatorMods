@@ -103,7 +103,7 @@ class WorkshopTest(unittest.TestCase):
         """After the Gitea rename the repo name equals the public GitHub name: only the
         Gitea host is private, never the owner nick or the repo name."""
         for public in (b"americantrucksimulatormods", b"alexalesha",
-                       b"github.com/alexalesha/americantrucksimulatormods"):
+                       b"github.com/mechtafork/americantrucksimulatormods"):
             self.assertFalse(any(bad in public for bad in FORBIDDEN), public)
 
     def test_layout(self):

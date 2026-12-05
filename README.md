@@ -2,11 +2,11 @@
 
 # AmericanTruckSimulatorMods - OpenRoad mods for American Truck Simulator
 
-Ten single-player mods for American Truck Simulator (game version 1.61) - the same as the [OpenRoad mods for ETS2](https://github.com/ALEXalesha/ETS2Mods) - with the tools that build them from the game's own files, plus "Деньги ATS.bat" / `money.bat` to set your money in a save.
+Ten single-player mods for American Truck Simulator (game version 1.61) - the same as the [OpenRoad mods for ETS2](https://github.com/MechtaFork/ETS2Mods) - with the tools that build them from the game's own files, plus "Деньги ATS.bat" / `money.bat` to set your money in a save.
 
 [Русский](README.ru.md)
 
-[![Status](https://img.shields.io/badge/status-stable-brightgreen)](#) [![Release](https://img.shields.io/github/v/release/ALEXalesha/AmericanTruckSimulatorMods)](https://github.com/ALEXalesha/AmericanTruckSimulatorMods/releases/latest) [![CI](https://github.com/ALEXalesha/AmericanTruckSimulatorMods/actions/workflows/ci.yml/badge.svg)](https://github.com/ALEXalesha/AmericanTruckSimulatorMods/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![ATS](https://img.shields.io/badge/American_Truck_Simulator-mods-1B2838?logo=steam&logoColor=white)](https://store.steampowered.com/app/270880/) [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
+[![Status](https://img.shields.io/badge/status-stable-brightgreen)](#) [![Release](https://img.shields.io/github/v/release/MechtaFork/AmericanTruckSimulatorMods)](https://github.com/MechtaFork/AmericanTruckSimulatorMods/releases/latest) [![CI](https://github.com/MechtaFork/AmericanTruckSimulatorMods/actions/workflows/ci.yml/badge.svg)](https://github.com/MechtaFork/AmericanTruckSimulatorMods/actions/workflows/ci.yml) [![License](https://img.shields.io/badge/license-MIT-blue)](LICENSE) [![ATS](https://img.shields.io/badge/American_Truck_Simulator-mods-1B2838?logo=steam&logoColor=white)](https://store.steampowered.com/app/270880/) [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/) [![Built with Claude Code](https://img.shields.io/badge/Built_with-Claude_Code-D97757?logo=claude&logoColor=white)](https://claude.com/claude-code)
 
 Code, tests and docs are written by Claude (Anthropic) in Claude Code. Ideas, testing and decisions - Alexey.
 
@@ -30,7 +30,7 @@ Code, tests and docs are written by Claude (Anthropic) in Claude Code. Ideas, te
 ## Install
 
 - **Steam Workshop:** subscribe to the OpenRoad mods for ATS and enable them in the Mod Manager.
-- **From a release:** on the [latest release](https://github.com/ALEXalesha/AmericanTruckSimulatorMods/releases/latest) download `OpenRoad_ATS_Mods.zip` (all ten mods with a short install note) or single `.scs` files. Put the `.scs` files into `Documents\American Truck Simulator\mod`.
+- **From a release:** on the [latest release](https://github.com/MechtaFork/AmericanTruckSimulatorMods/releases/latest) download `OpenRoad_ATS_Mods.zip` (all ten mods with a short install note) or single `.scs` files. Put the `.scs` files into `Documents\American Truck Simulator\mod`.
 - **Enable:** start the game, choose the profile, open the **Mod Manager**, move the mods you want to the active list in the order below (top = highest priority) and confirm. Do not enable Super Power together with Hyper Power.
 
 Release files:
